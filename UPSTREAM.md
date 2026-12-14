@@ -3,11 +3,11 @@
 ## 当前同步版本
 
 <!-- guide-sync:start -->
-- 当前同步提交：`e2605d3e2242bd6216c9255192b8a8957a08c55a`
-- 固定版本：https://github.com/eternity4719/HowToLiveBetter/tree/e2605d3e2242bd6216c9255192b8a8957a08c55a
-- 最新同步日期：2026-10-30（Asia/Shanghai）
-- 文件数：331
-- 目录 Git tree SHA：`f642051daaa3a84b963edf19ea34205c7441fddd`
+- 当前同步提交：`2e42ee1ff7cc41a76794dea07e78f6efb6226cc4`
+- 固定版本：https://github.com/eternity4719/HowToLiveBetter/tree/2e42ee1ff7cc41a76794dea07e78f6efb6226cc4
+- 最新同步日期：2026-12-14（Asia/Shanghai）
+- 文件数：344
+- 目录 Git tree SHA：`e6f451b64d8123300c8a73bc5547f2daca93cc3d`
 <!-- guide-sync:end -->
 
 ## 首次导入记录
